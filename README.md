@@ -1,0 +1,1 @@
+# privacy-policy_spesa_listApp
